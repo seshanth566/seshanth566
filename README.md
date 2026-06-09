@@ -29,7 +29,7 @@
 class Seshanth:
     name       = "Seshanth B"
     location   = "Trichy, Tamil Nadu, India 🇮🇳"
-    degree     = "B.E. CSE — K. Ramakrishnan College of Technology (2026)"
+    degree     = "B.E. CSE—K. Ramakrishnan College of Technology (2026)"
     cgpa       = 7.27 / 10
 
     stack = [
